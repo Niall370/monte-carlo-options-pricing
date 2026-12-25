@@ -1,0 +1,2 @@
+initial_value,delta,gamma,vega,theta,hedge_shares,horizon_trading_days,physical_drift,scenario_volatility,approximation_rmse
+-1035.0575474835402,-39.297332834058054,-3.4112809064105,-4264.101133013126,1181.8123126901721,39.297332834058054,10,0.06,0.25,8.592432040921194
